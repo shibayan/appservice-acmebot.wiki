@@ -8,6 +8,7 @@ If you only want to use the API externally, disable App Service Authentication a
 
 ```
 POST /api/certificate
+X-Functions-Key: <host key is here>
 ```
 
 #### Payload
@@ -56,6 +57,7 @@ Location: /api/certificate/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ```
 GET /api/certificate/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+X-Functions-Key: <host key is here>
 ```
 
 ### Response
