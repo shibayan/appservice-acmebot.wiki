@@ -1,6 +1,14 @@
 # REST API
 
+## Important notice
+
 If you only want to use the API externally, disable App Service Authentication and use the Azure Functions Host Key to execute the API.
+
+## Issuing flow
+
+1. Make a POST request to the Add Certificate endpoint
+2. 202 Accepted with Location header is returned.
+3. Execute periodically until the endpoint returned by the Location header returns something other than 202 Accepted.
 
 ## Add Certificate
 
