@@ -18,3 +18,4 @@ You will need the following:
 
 - [Frequently Asked Questions](https://github.com/shibayan/appservice-acmebot/wiki/Frequently-Asked-Questions)
 - [REST API](https://github.com/shibayan/appservice-acmebot/wiki/REST-API)
+- [Troubleshooting](https://github.com/shibayan/appservice-acmebot/wiki/Troubleshooting)
